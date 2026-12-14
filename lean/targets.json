@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-163314-BEB4-LargeIntegersArePrimePlusBoundedlyManyPowersOfTwo",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "4f0e385ef5ca53449a90f36d9d44fa60d53c863155d796d82270543cfc58ffd1",
+      "source": {
+        "revision": "d2a5fce364fd980c7cac3048d12fb2d62558c377",
+        "path": "README.md",
+        "sha256": "129573ec7ea58b13f40e305135ff1eb594a9f137a55db9a899bd22a939b34019",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section 3, printed page 50 of the 1977 proceedings version, first question in the paragraph beginning “The following question seems very difficult”. The normalized, affirmative formulation is Erdős Problems number 10.",
+        "prior_credit": "Paul Erdős posed the odd-exception question. Patrick X. Gallagher proved a density bound. Roger Crocker and Hao Pan established odd exceptions for two powers. Bogdan Grechuk observed a concrete even exception for three powers. Fixed Lean sources provide proofs for finite or fixed-bound exceptions."
+      },
+      "reading": {
+        "en": {
+          "statement": "Do there exist nonnegative integers $k$ and $N$ such that every integer $n\\geq N$ can be written as\n$$\nn=p+\\sum_{i=1}^{m}2^{e_i},\n$$\nwhere $p$ is prime, $0\\leq m\\leq k$, and the exponents $e_i$ are nonnegative integers?",
+          "title": "Erdős Problem 10 on representing large integers by a prime and boundedly many powers of two",
+          "value": "The explicit common bound and threshold allow a formal proof of eventual coverage or a formal disproof by arbitrarily large exceptions at every proposed bound."
+        },
+        "zh": {
+          "statement": "是否存在非负整数 $k$ 和 $N$，使每个整数 $n\\geq N$ 都可写成\n$$\nn=p+\\sum_{i=1}^{m}2^{e_i},\n$$\n其中 $p$ 是素数，$0\\leq m\\leq k$，且每个指数 $e_i$ 都是非负整数？",
+          "title": "Erdős 第 10 题：充分大的整数能否表示为一个素数与有界个二的幂之和",
+          "value": "显式固定统一项数上界与起始阈值，使形式化验证可以检验最终覆盖的证明，或对每个候选上界构造任意大的例外来否证它。"
+        }
+      }
+    }
+  }
 }
