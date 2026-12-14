@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "m=0 对应空和，任意重复指数均保留，0 次幂可作奇偶转换所需的单位项。",
+      "clause": "target",
+      "conclusion": "P 给出统一界下的最终覆盖。其经典否定对每个 k 和阈值 N 给出某个 n≥N 的失败。",
+      "definitions": "多重集的大小计入重复项，映射指数后以自然数加法求和，精确对应有限幂和。",
+      "dependencies": "用 Mathlib 自然数、素数和多重集。上游 `atTop` 的 eventual 用显式自然数阈值展开。",
+      "hypotheses": "N≤n 限定最终范围。Nat.Prime p、指数自然数与 exponents.card≤k 限定各次表示。",
+      "nonvacuity": "自然数与奇数在任意阈值后仍无界。每个 n≥2 用素数 2 和足够多的单位项均可表示，统一界才是实质条件。",
+      "quantifiers": "存在的 k、N 位于对 n 的全称量词之前。每个合格 n 有自己的素数和指数多重集。",
+      "scope_and_credit": "1977 年首问归 Paul Erdős。1980 年重述支持统一项数的读法。固定界例外与高密度结果只作为背景。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "785a32a94557edae0f7236ba5ef3ec057a0311f519dbf56fff4be378fc208101",
+  "repository": "lean4human/L4H-20261214-163314-BEB4-LargeIntegersArePrimePlusBoundedlyManyPowersOfTwo",
+  "reviewer_operation": "site-review-eEiFeUPdZzY7bvBIdgkhHDRFII2oYAtNXkl7lzaJj7E",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "原刊首问等价于否定存在一个 k 使所有充分大的奇数有合格表示。全域覆盖蕴含奇数覆盖。若界 k 覆盖阈值 N 以上的奇数，则阈值 N+1 以上的偶数从 n−1 的奇数表示加 2⁰ 获得表示，界 k+1 同时覆盖所有这些奇偶整数。P 与其否定分别完整回答原刊问题的否与是。",
+  "source_digest": "35e238afdb8f920e4955832e76ed5abf568415cf7b59db951a0cdf9fe3c1b3d8",
+  "target_id": "proposition"
+}
