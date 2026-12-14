@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "4f0e385ef5ca53449a90f36d9d44fa60d53c863155d796d82270543cfc58ffd1",
-      "source": {
-        "revision": "e1da416f31823ae3e5017fac8407bc18d48098e6",
-        "path": "README.md",
-        "sha256": "35e238afdb8f920e4955832e76ed5abf568415cf7b59db951a0cdf9fe3c1b3d8",
-        "authors": [
-          "Paul Erdős"
-        ],
-        "locator": "Section 3, printed page 50 of the 1977 proceedings version, first question in the paragraph beginning “The following question seems very difficult”. The normalized, affirmative formulation is Erdős Problems number 10.",
-        "prior_credit": "Paul Erdős posed the odd-exception question. Patrick X. Gallagher proved a density bound. Roger Crocker and Hao Pan established odd exceptions for two powers. Bogdan Grechuk observed a concrete even exception for three powers. Fixed Lean sources provide proofs for finite or fixed-bound exceptions."
-      },
       "reading": {
         "en": {
           "statement": "Do there exist nonnegative integers $k$ and $N$ such that every integer $n\\geq N$ can be written as\n$$\nn=p+\\sum_{i=1}^{m}2^{e_i},\n$$\nwhere $p$ is prime, $0\\leq m\\leq k$, and the exponents $e_i$ are nonnegative integers?",
@@ -35,7 +23,43 @@
           "title": "Erdős 第 10 题：充分大的整数能否表示为一个素数与有界个二的幂之和",
           "value": "显式固定统一项数上界与起始阈值，使形式化验证可以检验最终覆盖的证明，或对每个候选上界构造任意大的例外来否证它。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "空多重集对应 m=0，指数 0 对应 1。0 与 1 不能表示，允许统一阈值略去。",
+        "correspondence": {
+          "conclusion": "存在一个 k 和一个 N，使每个 n≥N 都有合格表示。否证给出每个 k 的任意大例外。",
+          "correspondence": "把 n−1 的奇数表示添一个 2⁰ 即得偶数表示，统一多用一项。全域覆盖也直接蕴含奇数覆盖，因此对原刊首问得到相反极性的同一判定。",
+          "definitions": "素数由 Nat.Prime 给出。指数多重集的大小是幂项数，映射 e ↦ 2^e 后取和。",
+          "hypotheses": "k、N 为非负整数，n≥N，指数为自然数。幂可重复并允许空和。",
+          "reviewer": "site-review-eEiFeUPdZzY7bvBIdgkhHDRFII2oYAtNXkl7lzaJj7E",
+          "scope": "覆盖原刊首问与固定上游的最终全域覆盖。正密度、等差数列和特定界变体各有独立陈述。",
+          "source_statement": "Erdős 1977 年第 3 节印刷页 50 首问，查询每个界是否留下无穷多个不可表示的奇数。"
+        },
+        "dependencies": "目标使用 Mathlib 的 Nat.Prime、Multiset、自然数幂与和。上游声明用于比对，不进入冻结公式。",
+        "domains": "n≥N≥0 保证题面整数落入 ℕ。p 与指数均在 ℕ，p 另须为素数。",
+        "evidence": {
+          "audit_sha256": "640382d042a1cea9c1e5ada9a7611568eefa0997fc8502677eb05c9ce6b90a2f",
+          "owner_pull_request": 1,
+          "proposal_sha256": "785a32a94557edae0f7236ba5ef3ec057a0311f519dbf56fff4be378fc208101"
+        },
+        "nonvacuity": "每个 N 后都有自然数与奇数。素数 2 在 k=0 可用空和表示，n≥2 也可由 2 加 n−2 个 1 表示。",
+        "preparer": "site-publication-e1da416f31823ae3e5017fac8407bc18d48098e6",
+        "reviewer": "site-review-eEiFeUPdZzY7bvBIdgkhHDRFII2oYAtNXkl7lzaJj7E",
+        "source_sha256": "35e238afdb8f920e4955832e76ed5abf568415cf7b59db951a0cdf9fe3c1b3d8",
+        "target_digest": "4f0e385ef5ca53449a90f36d9d44fa60d53c863155d796d82270543cfc58ffd1"
+      },
+      "source": {
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section 3, printed page 50 of the 1977 proceedings version, first question in the paragraph beginning “The following question seems very difficult”. The normalized, affirmative formulation is Erdős Problems number 10.",
+        "path": "README.md",
+        "prior_credit": "Paul Erdős posed the odd-exception question. Patrick X. Gallagher proved a density bound. Roger Crocker and Hao Pan established odd exceptions for two powers. Bogdan Grechuk observed a concrete even exception for three powers. Fixed Lean sources provide proofs for finite or fixed-bound exceptions.",
+        "revision": "e1da416f31823ae3e5017fac8407bc18d48098e6",
+        "sha256": "35e238afdb8f920e4955832e76ed5abf568415cf7b59db951a0cdf9fe3c1b3d8"
+      },
+      "state": "ready",
+      "target_digest": "4f0e385ef5ca53449a90f36d9d44fa60d53c863155d796d82270543cfc58ffd1"
     }
   }
 }
